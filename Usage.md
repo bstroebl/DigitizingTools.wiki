@@ -1,0 +1,42 @@
+Every tool is activated as soon as the active layer is of an appropriate type and in edit mode. 
+All edits can be undone/redone using QGIS' standard undo/redo capabilities.
+
+## Description of the tools
+### Split multi part to single part
+**applies to**: MultiPoint, MultiLine and MultiPolygon layer
+
+The selected multi-part features in the active layer are split into single part and added to the layer as new features, though keeping the attributes of the original (multi-part) feature.
+
+### Cut with polygon from another layer
+**applies to**: line and polygon layer (multi or single part)
+
+Choose another layer whose selected features are used like a cookie cutter on the active layer. Everything that falls under the cutter feature(s) is erased. If a feature would completely disappear a message is issued to the user, asking if this feature should be deleted.
+
+### Fill ring
+**applies to**: polygon layer (multi or single part)
+
+Fill rings (islands) in polygons with new features. This tool has two modes:
+
+1. batch mode: all rings in the selected features are filled with new features. The attribute set for all features is identical and can be entered once.
+
+2. interactive mode: click any vertex of the ring to be filled and enter the attributes for the new feature to be snuggled into the ring.
+
+### Fill gap
+**applies to**: polygon layer (multi or single part)
+
+Fill gaps between the selected polygons of the active layer with new features. This tool has two modes:
+
+1. batch mode: all gaps between the selected features are filled with new features. The attribute set for all features is identical and can be entered once.
+
+2. interactive mode: click any vertex of a polygon adjacent to the gap to be filled and enter the attributes for the new feature to be snuggled into the gap.
+
+### Split selected features with selected line(s) from another layer
+**applies to**: line and polygon layer (multi or single part)
+
+Splits all selected features of the active layer with the selected line features of another layer. The splitting creates new features (not multi features).
+Each new feature resulting from being split retains its original attributes. 
+
+### Prolong line
+**applies to**: line layer (multi or single part)
+
+Continue editing existing line features. Just click any end point of an existing line and digitize new vertices as if you would digitize a new feature.
