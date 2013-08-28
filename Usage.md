@@ -24,7 +24,7 @@ Fill rings (islands) in polygons with new features. This tool has two modes:
 ### Fill gap
 **applies to**: polygon layer (multi or single part)
 
-Fill gaps between the selected polygons of the active layer with new features. This tool has two modes:
+Fill gaps between the selected polygons of the active layer with new features. The algorithm has to union all selected features first, thus the selection is necessary to speed up the process, especially if the layer contains **many** features. This tool has two modes:
 
 1. batch mode: all gaps between the selected features are filled with new features. The attribute set for all features is identical and can be entered once.
 
