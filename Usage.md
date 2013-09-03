@@ -36,6 +36,15 @@ Fill gaps between the selected polygons of the active layer with new features. T
 Splits all selected features of the active layer with the selected line features of another layer. The splitting creates new features (not multi features).
 Each new feature resulting from being split retains its original attributes. 
 
+### Flip line
+**applies to**: line layer (multi or single part; does not make too much sense with multi part, though)
+
+Flip the direction of a line, i.e. reverse the node order within the line. This tool has two modes:
+
+1. batch mode: all selected lines are flipped.
+
+2. interactive mode: click any line feature to have it flipped (successful clicking depends on layer's snap settings).
+
 ### Prolong line
 **applies to**: line layer (multi or single part)
 
