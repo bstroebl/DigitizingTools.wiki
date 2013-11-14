@@ -5,7 +5,9 @@ All edits can be undone/redone using QGIS' standard undo/redo capabilities.
 ### Split multi part to single part
 **applies to**: MultiPoint, MultiLine and MultiPolygon layer
 
-The selected multi-part features in the active layer are split into single part and added to the layer as new features, though keeping the attributes of the original (multi-part) feature.
+1. batch mode: The selected multi-part features in the active layer are split into single part and added to the layer as new features, keeping the attributes of the original (multi-part) feature.
+
+2. interactive mode: click on any multi-part feature it will be split into single parts which are added to the layer as new features, keeping the attributes of the original (multi-part) feature. 
 
 ### Cut with polygon from another layer
 **applies to**: line and polygon layer (multi or single part)
