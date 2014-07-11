@@ -12,7 +12,7 @@ All edits can be undone/redone using QGIS' standard undo/redo capabilities.
 ### Extract part
 **applies to**: MultiPoint, MultiLine and MultiPolygon layer
 
-Click on any part of a multi-part feature. The part will be deleted from the original feature and added as a new (single-part) feature to the layer.
+Click on any part of a multi-part feature. The part will be deleted from the original feature and added as a new (single-part) feature to the layer keeping the attributes of its parent (multi-part) feature.
 
 ### Cut with polygon from another layer
 **applies to**: line and polygon layer (multi or single part)
