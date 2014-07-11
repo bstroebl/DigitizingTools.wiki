@@ -7,7 +7,12 @@ All edits can be undone/redone using QGIS' standard undo/redo capabilities.
 
 1. batch mode: The selected multi-part features in the active layer are split into single part and added to the layer as new features, keeping the attributes of the original (multi-part) feature.
 
-2. interactive mode: click on any multi-part feature it will be split into single parts which are added to the layer as new features, keeping the attributes of the original (multi-part) feature. 
+2. interactive mode: click on any multi-part feature. The feature will be split into single parts which are added to the layer as new features, keeping the attributes of the original (multi-part) feature. 
+
+### Extract part
+**applies to**: MultiPoint, MultiLine and MultiPolygon layer
+
+Click on any part of a multi-part feature. The part will be deleted from the original feature and added as a new (single-part) feature to the layer.
 
 ### Cut with polygon from another layer
 **applies to**: line and polygon layer (multi or single part)
@@ -19,18 +24,18 @@ Choose another layer whose selected features are used like a cookie cutter on th
 
 Fill rings (islands) in polygons with new features. This tool has two modes:
 
-1. batch mode: all rings in the selected features are filled with new features. The attribute set for all features is identical and can be entered once.
+1. batch mode: all rings in the selected features are filled with new features. The attribute set for all features is identical and can be entered once if form popup after feature creation is not suppressed.
 
-2. interactive mode: click any vertex of the ring to be filled and enter the attributes for the new feature to be snuggled into the ring.
+2. interactive mode: click any vertex of the ring to be filled. A new feature is snuggled into the ring.
 
 ### Fill gap
 **applies to**: polygon layer (multi or single part)
 
 Fill gaps between the selected polygons of the active layer with new features. The algorithm has to union all selected features first, thus the selection is necessary to speed up the process, especially if the layer contains **many** features. This tool has two modes:
 
-1. batch mode: all gaps between the selected features are filled with new features. The attribute set for all features is identical and can be entered once.
+1. batch mode: all gaps between the selected features are filled with new features. The attribute set for all features is identical and can be entered once if form popup after feature creation is not suppressed.
 
-2. interactive mode: click any vertex of a polygon adjacent to the gap to be filled and enter the attributes for the new feature to be snuggled into the gap.
+2. interactive mode: click any vertex of a polygon adjacent to the gap to be filled. A new feature is snuggled into the gap.
 
 ### Split selected features with selected line(s) from another layer
 **applies to**: line and polygon layer (multi or single part)
