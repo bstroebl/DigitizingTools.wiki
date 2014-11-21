@@ -37,10 +37,10 @@ Fill gaps between the selected polygons of the active layer with new features. T
 
 2. interactive mode: click any vertex of a polygon adjacent to the gap to be filled. A new feature is snuggled into the gap.
 
-### Split selected features with selected line(s) from another layer
+### Split selected features with selected line from another layer
 **applies to**: line and polygon layer (multi or single part)
 
-Splits all selected features of the active layer with the selected line features of another layer. The splitting creates new features (not multi features).
+Splits all selected features of the active layer with the selected line feature of another layer. The splitting creates new features (not multi features).
 Each new feature resulting from being split retains its original attributes. 
 
 ### Flip line
