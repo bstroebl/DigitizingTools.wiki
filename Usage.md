@@ -17,7 +17,7 @@ Click on any part of a multi-part feature. The part will be deleted from the ori
 ### Cut with polygon from another layer
 **applies to**: line and polygon layer (multi or single part)
 
-Choose another layer whose selected features are used like a cookie cutter on the active layer. Everything that falls under the cutter feature(s) is erased. If a feature would completely disappear a message is issued to the user, asking if this feature should be deleted.
+Choose another layer whose selected features are used like a cookie cutter on the active layer. Everything that falls under the cutter feature(s) is erased. If a selection exists in the active layer only selected features are cut. In case a feature would completely disappear, a message is issued to the user, asking if this feature should be deleted.
 
 ### Fill ring
 **applies to**: polygon layer (multi or single part)
