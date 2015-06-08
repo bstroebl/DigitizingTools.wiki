@@ -26,7 +26,7 @@ Fill rings (islands) in polygons with new features. This tool has two modes:
 
 1. batch mode: all rings in the selected features are filled with new features. The attribute set for all features is identical and can be entered once if form popup after feature creation is not suppressed.
 
-2. interactive mode: click any vertex of the ring to be filled. A new feature is snuggled into the ring.
+2. interactive mode: click into any the ring. A new feature is snuggled into the ring.
 
 ### Fill gap
 **applies to**: polygon layer (multi or single part)
@@ -35,7 +35,12 @@ Fill gaps between the selected polygons of the active layer with new features. T
 
 1. batch mode: all gaps between the selected features are filled with new features. The attribute set for all features is identical and can be entered once if form popup after feature creation is not suppressed.
 
-2. interactive mode: click any vertex of a polygon adjacent to the gap to be filled. A new feature is snuggled into the gap.
+2. interactive mode: click into the gap to be filled. A new feature is snuggled into the gap.
+
+### Fill gap (all visible layers)
+**applies to**: polygon layer (multi or single part)
+
+Fill gaps between the polygons of all visible layers with a new feature: click into the gap to be filled. A new feature is snuggled into the gap.
 
 ### Split selected features with selected line from another layer
 **applies to**: line and polygon layer (multi or single part)
