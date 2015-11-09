@@ -14,6 +14,11 @@ All edits can be undone/redone using QGIS' standard undo/redo capabilities.
 
 Click on any part of a multi-part feature. The part will be deleted from the original feature and added as a new (single-part) feature to the layer keeping the attributes of its parent (multi-part) feature.
 
+### Merge selected features
+**applies to**: any layer with a primary key field, i.e. a database layer
+
+This works as the _Merge selected features_ button in QGIS Core, except that Core's _Merge selected features_ deletes all selected features and then inserts a new feature. DigitizingTools' method offers the user to choose which feature to keep by choose its primary key value. This feature's geometry is updated with the combined geometry of all selected features, while all other selected features are deleted. This feature will be removed once [#13490](http://hub.qgis.org/issues/13490) is closed and implemented.
+
 ### Cut with polygon from another layer
 **applies to**: line and polygon layer (multi or single part)
 
