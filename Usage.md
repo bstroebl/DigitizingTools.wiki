@@ -19,6 +19,11 @@ Click on any part of a multi-part feature. The part will be deleted from the ori
 
 This works as the _Merge selected features_ button in QGIS Core, except that Core's _Merge selected features_ deletes all selected features and then inserts a new feature. DigitizingTools' method offers the user to choose which feature to keep by choosing its primary key value. This feature's geometry is updated with the combined geometry of all selected features, while all other selected features are deleted. This feature will be removed once [#13490](http://hub.qgis.org/issues/13490) is closed and implemented.
 
+### Exchange geometries between two selected features
+**applies to**: any vector layer
+
+Exchanges the geometries between two selected features of the active layer. Reasoning: when splitting features in a layer coming from a database provider the user can thus control which feature is going to keep the primary key value (important for related tables).
+
 ### Cut with polygon from another layer
 **applies to**: line and polygon layer (multi or single part)
 
