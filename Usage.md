@@ -1,4 +1,4 @@
-Every tool is activated as soon as the active layer is of an appropriate type and in edit mode. 
+Every tool is activated as soon as the active layer is of an appropriate type and in edit mode. Keep in mind that some tools need that the current layer's CRS matches the project CRS.  
 All edits can be undone/redone using QGIS' standard undo/redo capabilities.
 
 ## Description of the tools
