@@ -9,7 +9,7 @@ All edits can be undone/redone using QGIS' standard undo/redo capabilities.
 
 2. interactive mode: click on any multi-part feature. The feature will be split into single parts which are added to the layer as new features, keeping the attributes of the original (multi-part) feature. 
 
-### Extract part
+### Split off one part and add it as new feature
 **applies to**: MultiPoint, MultiLine and MultiPolygon layer
 
 Click on any part of a multi-part feature. The part will be deleted from the original feature and added as a new (single-part) feature to the layer keeping the attributes of its parent (multi-part) feature.
