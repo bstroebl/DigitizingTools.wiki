@@ -29,6 +29,11 @@ Exchanges the geometries between two selected features of the active layer. Reas
 
 Choose another layer whose selected features are used like a cookie cutter on the active layer. Everything that falls under the cutter feature(s) is erased. If a selection exists in the active layer only selected features are cut. In case a feature would completely disappear, a message is issued to the user, asking if this feature should be deleted.
 
+### Clip with polygon from another layer
+**applies to**: line and polygon layer (multi or single part)
+
+Choose another layer whose selected feature is used like a cookie cutter on the active layer. Everything that falls under this feature will survive, everything outside will be erased. If a selection exists in the active layer only selected features will be clipped.
+
 ### Fill ring
 **applies to**: polygon layer (multi or single part)
 
