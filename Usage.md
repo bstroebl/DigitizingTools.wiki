@@ -72,7 +72,7 @@ Flip the direction of a line, i.e. reverse the node order within the line. This 
 
 2. interactive mode: click any line feature to have it flipped (successful clicking depends on layer's snap settings).
 
-### Prolong line
+### Amend line
 **applies to**: line layer (multi or single part)
 
 Continue editing existing line features. Just click any end point of an existing line and digitize new vertices as if you would digitize a new feature.
