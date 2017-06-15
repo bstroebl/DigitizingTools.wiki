@@ -14,6 +14,12 @@ All edits can be undone/redone using QGIS' standard undo/redo capabilities.
 
 Click on any part of a multi-part feature. The part will be deleted from the original feature and added as a new (single-part) feature to the layer keeping the attributes of its parent (multi-part) feature.
 
+### Split features
+**applies to**: Line, multiLine, polygon and multiPolygon layers
+
+Works exactly like _Split Features_ tool in QGIS' _Advanced Digitizing Toolbar_ when applied to non-multi features. When applied to multi features the user is asked which of the newly created geometries (fraction of a part) should become the new feature. The other fraction stays as part within the original multi feature.
+Thus it replaces QGIS' _Split Parts_, too, which is of limited use, because its application results in an invalid geometry if the split-off part is not edited any further.
+
 ### Merge selected features
 **applies to**: any layer with a primary key field, i.e. a database layer
 
@@ -72,7 +78,7 @@ Flip the direction of a line, i.e. reverse the node order within the line. This 
 
 2. interactive mode: click any line feature to have it flipped (successful clicking depends on layer's snap settings).
 
-### Amend line
+### Amend line - removed in Version 0.11.0 (QGIS 2.16+)
 **applies to**: line layer (multi or single part)
 
 Continue editing existing line features. Just click any end point of an existing line and digitize new vertices as if you would digitize a new feature.
