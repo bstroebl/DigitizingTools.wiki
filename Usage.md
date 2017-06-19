@@ -17,8 +17,13 @@ Click on any part of a multi-part feature. The part will be deleted from the ori
 ### Split features
 **applies to**: Line, multiLine, polygon and multiPolygon layers
 
-Works exactly like _Split Features_ tool in QGIS' _Advanced Digitizing Toolbar_ when applied to non-multi features. When applied to multi features the user is asked which of the newly created geometries (fraction of a part) should become the new feature. The other fraction stays as part within the original multi feature.
+Works exactly like _Split Features_ tool in QGIS' _Advanced Digitizing Toolbar_ when applied to non-multi features. When applied to multi features the user is asked via a dialog (see below) which of the newly created geometries (fraction of a part) should become the new feature. The other fraction stays as part within the original multi feature.
 Thus it replaces QGIS' _Split Parts_, too, which is of limited use, because its application results in an invalid geometry if the split-off part is not edited any further.
+The dialog shown when splitting multi-part features has four buttons:
+1. `Cancel` aborts the current splitting operation and leaves all features untouched.
+2. `No to All` aborts the splitting of the **current** feature and leaves it untouched.
+3. `No` leaves the currently highlighted fraction in the multi-part feature.
+4. `Yes` accepts the currently highlighted fraction for becoming the new feature feature.
 
 ### Merge selected features
 **applies to**: any layer with a primary key field, i.e. a database layer
