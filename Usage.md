@@ -23,17 +23,17 @@ The dialog shown when splitting multi-part features has four buttons:
 1. `Cancel` aborts the current splitting operation and leaves all features untouched.
 2. `No to All` aborts the splitting of the **current** feature and leaves it untouched.
 3. `No` leaves the currently highlighted fraction in the multi-part feature.
-4. `Yes` accepts the currently highlighted fraction for becoming the new feature feature.
+4. `Yes` accepts the currently highlighted fraction for becoming the new feature.
 
 ### Merge selected features
 **applies to**: any layer with a primary key field, i.e. a database layer
 
 This works as the _Merge selected features_ button in QGIS Core, except that Core's _Merge selected features_ deletes all selected features and then inserts a new feature. DigitizingTools' method offers the user to choose which feature to keep by choosing its primary key value. This feature's geometry is updated with the combined geometry of all selected features, while all other selected features are deleted. This feature will be removed once [#13490](http://hub.qgis.org/issues/13490) is closed and implemented.
 
-### Exchange geometries between two selected features
+### Exchange attributes between selected features
 **applies to**: any vector layer
 
-Exchanges the geometries between two selected features of the active layer. Reasoning: when splitting features in a layer coming from a database provider the user can thus control which feature is going to keep the primary key value (important for related tables).
+Exchanges the attributes between two selected features of the active layer. Reasoning: when splitting features in a layer coming from a database provider the user can thus control which feature is going to keep the primary key value (important for related tables).
 
 ### Cut with polygon from another layer
 **applies to**: line and polygon layer (multi or single part)
