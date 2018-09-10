@@ -1,4 +1,7 @@
-Every tool is activated as soon as the active layer is of an appropriate type and in edit mode. Keep in mind that some tools need that the current layer's CRS matches the project CRS.  
+Every tool is activated as soon as the active layer is of an appropriate type and in edit mode. Keep in mind that some tools need that the current layer's CRS matches the project CRS. 
+
+As a general rule of thumb your **editing layer's CRS and the project's CRS should match**. It makes life easier. If you need results in a different CRS, transform the layer after you have finished your digitizing session.
+ 
 All edits can be undone/redone using QGIS' standard undo/redo capabilities.
 
 ## Description of the tools
