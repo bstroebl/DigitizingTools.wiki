@@ -38,12 +38,18 @@ This works as the _Merge selected features_ button in QGIS Core, except that Cor
 
 Exchanges the attributes between two selected features of the active layer. Reasoning: when splitting features in a layer coming from a database provider the user can thus control which feature is going to keep the primary key value (important for related tables).
 
-### Cut with polygon from another layer
+### Cut with polygon from another layer - removed in Version 1.4.0
+
+Use processing's in-place editing `Difference` instead.
+
 **applies to**: line and polygon layer (multi or single part)
 
 Choose another layer whose selected features are used like a cookie cutter on the active layer. Everything that falls under the cutter feature(s) is erased. If a selection exists in the active layer only selected features are cut. In case a feature would completely disappear, a message is issued to the user, asking if this feature should be deleted.
 
-### Clip with polygon from another layer
+### Clip with polygon from another layer - removed in Version 1.4.0
+
+Use processing's in-place editing `Clip` instead.
+
 **applies to**: line and polygon layer (multi or single part)
 
 Choose another layer whose selected feature is used like a cookie cutter on the active layer. Everything that falls under this feature will survive, everything outside will be erased. If a selection exists in the active layer only selected features will be clipped.
@@ -71,7 +77,10 @@ Fill gaps between the selected polygons of the active layer with new features. T
 
 Fill gaps between the polygons of all visible layers with a new feature: click into the gap to be filled. A new feature is snuggled into the gap.
 
-### Split selected features with selected line from another layer
+### Split selected features with selected line from another layer - removed in Version 1.4.0
+
+Use processing's in-place editing `Split with lines` instead.
+
 **applies to**: line and polygon layer (multi or single part)
 
 Splits all selected features of the active layer with the selected line feature of another layer. The splitting creates new features (not multi features).
