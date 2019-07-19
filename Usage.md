@@ -86,6 +86,8 @@ Flip the direction of a line, i.e. reverse the node order within the line. This 
 
 2. interactive mode: click any line feature to have it flipped (successful clicking depends on layer's snap settings).
 
+There are two differences between this tool and the QGIS 3 tool _Reverse line_: First this tool features a batch mode to flip all selected lines in one go and second it flips all parts of a multiline feature whereas QGIS' own tool allows to reverse each part separately (which might make more sense).
+
 ### Amend line - removed in Version 0.11.0 (QGIS 2.16+)
 **applies to**: line layer (multi or single part)
 
