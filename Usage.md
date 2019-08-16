@@ -40,7 +40,7 @@ Exchanges the attributes between two selected features of the active layer. Reas
 
 ### Cut with polygon from another layer - removed in Version 1.4.0
 
-Use processing's in-place editing `Difference` instead.
+Use processing's in-place editing `Difference` instead, see [Video](https://github.com/bstroebl/DigitizingTools/blob/master/documentation/use_of_in_place_processing.mp4).
 
 **applies to**: line and polygon layer (multi or single part)
 
@@ -48,7 +48,7 @@ Choose another layer whose selected features are used like a cookie cutter on th
 
 ### Clip with polygon from another layer - removed in Version 1.4.0
 
-Use processing's in-place editing `Clip` instead.
+Use processing's in-place editing `Clip` instead, see [Video](https://github.com/bstroebl/DigitizingTools/blob/master/documentation/use_of_in_place_processing.mp4).
 
 **applies to**: line and polygon layer (multi or single part)
 
