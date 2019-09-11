@@ -42,17 +42,27 @@ Exchanges the attributes between two selected features of the active layer. Reas
 
 Use processing's in-place editing `Difference` instead, see [Video](https://github.com/bstroebl/DigitizingTools/blob/master/documentation/use_of_in_place_processing.mp4).
 
-**applies to**: line and polygon layer (multi or single part)
+### Cut with polygon - new in Version 1.5.0
 
-Choose another layer whose selected features are used like a cookie cutter on the active layer. Everything that falls under the cutter feature(s) is erased. If a selection exists in the active layer only selected features are cut. In case a feature would completely disappear, a message is issued to the user, asking if this feature should be deleted.
+**applies to**: polygon layer (multi or single part)
+
+1. interactive mode: left click on any feature in the current layer to be used like a cookie cutter. Those parts of other features covered by the cutter feature are erased. If more than one feature is situated at the click point, any of them is highlighted. Use the right mouse button to iterate through the features in question. They will be highlighted each after another. Click the left mouse button to use the currently highlighted feature for cutting.
+
+2. batch mode: If a selection exists in the current layer, the selected features are used for cutting. 
+
+In case a feature would completely disappear by the cutting process, a message is issued to the user, asking if this feature should be deleted.
 
 ### Clip with polygon from another layer - removed in Version 1.4.0
 
 Use processing's in-place editing `Clip` instead, see [Video](https://github.com/bstroebl/DigitizingTools/blob/master/documentation/use_of_in_place_processing.mp4).
 
-**applies to**: line and polygon layer (multi or single part)
+### Clip with polygon - new in Version 1.5.0
 
-Choose another layer whose selected feature is used like a cookie cutter on the active layer. Everything that falls under this feature will survive, everything outside will be erased. If a selection exists in the active layer only selected features will be clipped.
+**applies to**: polygon layer (multi or single part)
+
+1. interactive mode: left click on any feature in the current layer to be used like a cookie cutter. Those parts of other features outside of the clipper feature are erased. If more than one feature is situated at the click point, any of them is highlighted. Use the right mouse button to iterate through the features in question. They will be highlighted each after another. Click the left mouse button to use the currently highlighted feature for clipping.
+
+2. batch mode: If a selection exists in the current layer, the selected features are used for clipping. 
 
 ### Fill ring
 **applies to**: polygon layer (multi or single part)
